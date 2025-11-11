@@ -1,0 +1,23 @@
+WFMatchAI_TED_v1_by_Uke/
+├── README.md
+├── /assets/
+│   ├── fondo_TED_WFSystems.png
+│   ├── logo_WFSystems.png
+│   ├── portada_LinkedIn.png
+│   └── paleta_colores.json
+├── /audio/
+│   ├── voz_ES.mp3
+│   ├── voz_EN.mp3
+│   └── musica_corporativa.mp3
+├── /scripts/
+│   ├── guion_ES.txt
+│   ├── guion_EN.txt
+│   ├── storyboard_ES.json
+│   └── storyboard_EN.json
+├── /config/
+│   ├── synthesia_template.json
+│   └── runway_setup.yaml
+├── /social/
+│   ├── LinkedIn_post_ES.txt
+│   └── LinkedIn_post_EN.txt
+└── LICENSE
